@@ -1,0 +1,25 @@
+{
+    "baseline": {
+        "total_fuel_l": 1.0707262317522694,
+        "total_regen_kwh": 1.8673928526480568,
+        "average_final_soc": 0.539614920951188,
+        "minimum_final_soc": 0.427415350727199,
+        "maximum_final_soc": 0.6286395004220964,
+        "average_delta_soc": -0.06038507904881195,
+        "total_battery_energy_change_kwh": -1.5700120552691108
+    },
+    "predictive": {
+        "total_fuel_l": 1.5704210492388009,
+        "total_regen_kwh": 1.8673928526480568,
+        "average_final_soc": 0.5454036930278172,
+        "minimum_final_soc": 0.5007504937080745,
+        "maximum_final_soc": 0.5879822430449131,
+        "average_delta_soc": -0.05459630697218271,
+        "total_battery_energy_change_kwh": -1.4195039812767503
+    },
+    "difference": {
+        "fuel_difference_l": 0.49969481748653144,
+        "fuel_difference_percent": 46.66877514234136,
+        "battery_energy_change_difference_kwh": 0.15050807399236055
+    }
+}

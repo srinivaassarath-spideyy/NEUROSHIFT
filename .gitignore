@@ -1,0 +1,56 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.envrc
+secrets.h
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node.js dependencies and builds
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Machine learning model artifacts
+*.joblib
+*.pkl
+*.pickle
+
+# macOS system files
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Backup and temporary files
+*.bak
+*.backup*
+*.before_*
+*_backup.py
+*.save
+*~
+*.tmp
+*.log
+
+# Jupyter generated files
+.ipynb_checkpoints/
+
+# Development snapshots
+*.working
+*.before-*

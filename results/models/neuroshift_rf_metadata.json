@@ -1,0 +1,144 @@
+{
+  "model": "RandomForestRegressor",
+  "wrapper": "MultiOutputRegressor",
+  "n_estimators": 300,
+  "max_depth": 16,
+  "min_samples_leaf": 2,
+  "random_state": 42,
+  "horizon_seconds": 15,
+  "train_cycles": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "test_cycles": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "features": [
+    "speed_kmh",
+    "acceleration_ms2",
+    "wheel_power_kw",
+    "previous_power_kw",
+    "power_change_kw",
+    "speed_change_kmh",
+    "soc_before"
+  ],
+  "targets": [
+    "target_t+1",
+    "target_t+2",
+    "target_t+3",
+    "target_t+4",
+    "target_t+5",
+    "target_t+6",
+    "target_t+7",
+    "target_t+8",
+    "target_t+9",
+    "target_t+10",
+    "target_t+11",
+    "target_t+12",
+    "target_t+13",
+    "target_t+14",
+    "target_t+15"
+  ],
+  "training_samples": 1680,
+  "testing_samples": 420,
+  "mae_kw": 14.464052888599827,
+  "rmse_kw": 22.753631075697772,
+  "training_time_s": 2.5066357089963276,
+  "inference_ms_per_sample": 0.5675347214232066,
+  "prediction_min_kw": -64.50725798852852,
+  "prediction_max_kw": 90.24533322843031,
+  "horizon_results": [
+    {
+      "horizon_s": 1,
+      "mae_kw": 6.033035866580299,
+      "rmse_kw": 13.712303208339279
+    },
+    {
+      "horizon_s": 2,
+      "mae_kw": 9.611689581228992,
+      "rmse_kw": 18.336909610898648
+    },
+    {
+      "horizon_s": 3,
+      "mae_kw": 12.43926288148762,
+      "rmse_kw": 20.867554795441297
+    },
+    {
+      "horizon_s": 4,
+      "mae_kw": 14.15624005238364,
+      "rmse_kw": 22.2451775198506
+    },
+    {
+      "horizon_s": 5,
+      "mae_kw": 14.899733766752737,
+      "rmse_kw": 22.41081013462045
+    },
+    {
+      "horizon_s": 6,
+      "mae_kw": 15.125741180446052,
+      "rmse_kw": 22.436689860584178
+    },
+    {
+      "horizon_s": 7,
+      "mae_kw": 15.906768402602943,
+      "rmse_kw": 23.656803823513282
+    },
+    {
+      "horizon_s": 8,
+      "mae_kw": 16.36995249178427,
+      "rmse_kw": 24.397920116298803
+    },
+    {
+      "horizon_s": 9,
+      "mae_kw": 16.163875234624626,
+      "rmse_kw": 23.815581315729247
+    },
+    {
+      "horizon_s": 10,
+      "mae_kw": 16.259881418142587,
+      "rmse_kw": 23.992605688838932
+    },
+    {
+      "horizon_s": 11,
+      "mae_kw": 15.651687299147731,
+      "rmse_kw": 23.543593477109358
+    },
+    {
+      "horizon_s": 12,
+      "mae_kw": 15.663307288110186,
+      "rmse_kw": 24.16104621760651
+    },
+    {
+      "horizon_s": 13,
+      "mae_kw": 15.640287643129042,
+      "rmse_kw": 24.136579069608317
+    },
+    {
+      "horizon_s": 14,
+      "mae_kw": 16.020577042634216,
+      "rmse_kw": 24.470418901095105
+    },
+    {
+      "horizon_s": 15,
+      "mae_kw": 17.018753179942436,
+      "rmse_kw": 26.239882849267715
+    }
+  ]
+}

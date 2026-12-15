@@ -1,0 +1,21 @@
+{
+    "simulation_time_s": 120.0,
+    "fuel_used_l": 0.019239631814159303,
+    "initial_soc": 0.6,
+    "final_soc": 0.4750468777745585,
+    "soc_change": -0.12495312222544147,
+    "minimum_soc": 0.4519418535949934,
+    "maximum_soc": 0.6,
+    "ice_energy_kwh": 0.059719817151151315,
+    "motor_energy_kwh": 0.2497919426546614,
+    "regen_energy_kwh": 0.11647051168211461,
+    "maximum_speed_kmh": 80.0,
+    "maximum_power_demand_kw": 29.04992799214417,
+    "minimum_power_demand_kw": -95.32243412894373,
+    "mode_counts": {
+        "ELECTRIC": 90,
+        "REGENERATE": 21,
+        "HYBRID": 8,
+        "IDLE": 2
+    }
+}

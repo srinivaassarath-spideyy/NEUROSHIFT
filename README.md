@@ -10,6 +10,32 @@ Developed for ENERGYTHON 2026 at graVITas, VIT.
 
 ---
 
+
+## Dashboard Preview
+
+### NEUROSHIFT Command Center
+
+![NEUROSHIFT Dashboard](docs/screenshots/dashboard-overview.png)
+
+### Predictive Intelligence
+
+Recorded wheel demand and 15-second forecast bounds
+generated using constrained Ridge regression.
+
+![Predictive MPC](docs/screenshots/predictive-mpc.png)
+
+### Controller Performance Comparison
+
+Comparison of Rule-Based EMS V2 and Predictive MPC V6
+across 20 simulated driving cycles.
+
+![Controller Comparison](docs/screenshots/controller-comparison.png)
+
+> Screenshots represent recorded simulation playback,
+> not real-world vehicle validation.
+
+---
+
 ## Overview
 
 NEUROSHIFT explores predictive energy management for
